@@ -1,7 +1,6 @@
-import array
+# Variable tipo array (lista en Python) con el nombre exacto del enunciado
+diasFestivos = ["25-12", "1-1", "6-1"]
 
-# 'i' indica que solo acepta números enteros (signed int), como int[] en Java
-festivos = array.array('i', [25, 1, 6])
-
-for i in range(len(festivos)):
-    print(f"Festivo {i + 1}: día {festivos[i]}")
+print("Días festivos de Navidad:")
+for i in range(len(diasFestivos)):
+    print(diasFestivos[i])
